@@ -1,0 +1,7 @@
+id = "moegi-theme"
+name = "Moegi Theme"
+version = "1.0.0"
+schema_version = 1
+authors = ["Stylianos Tsoumanis <styltsoum@gmail.com>"]
+description = "Moegi theme collection for Zed"
+repository = "https://github.com/styltsou/moegi-themes-zed"
